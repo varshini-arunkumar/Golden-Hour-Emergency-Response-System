@@ -13,7 +13,7 @@ An intelligent crash detection and emergency response system featuring ESP32 sim
 - [Software Dashboard Simulation](https://boisterous-dieffenbachia-df976c.netlify.app)
 - [ESP32 Wokwi Simulation](https://wokwi.com/projects/484472228902614017)
 - [Sensor Dataset](sensor_replay.csv)
-- [Demo Video](YOUR_GOOGLE_DRIVE_VIDEO_LINK)
+- [Demo Video](Video_Demo...)
 - [Project Pitch](Golden_Hour_Hackathon_Pitch.pptx)
 - [Idea Submission](Golden_Hour_Idea_Submission.pdf)
 
@@ -261,7 +261,7 @@ Physical ESP32 implementation, automotive-grade sensors, live GPS, secure cellul
 | Software simulation | [Software Dashboard Simulation](https://wokwi.com/projects/484472228902614017) |
 | Hardware simulation | [Open Wokwi Project](https://wokwi.com/projects/484472228902614017) |
 | Sensor dataset | [View CSV](sensor_replay.csv) |
-| Demo video | [Watch Demo](YOUR_GOOGLE_DRIVE_VIDEO_LINK) |
+| Demo video | [Watch Demo](Video_Demo...) |
 | Project pitch | [View Pitch Deck](Golden_Hour_Hackathon_Pitch.pptx) |
 | Idea submission | [View Idea PDF](Golden_Hour_Idea_Submission.pdf) |
 | Technical architecture | [View Architecture](Golden_Hour_Technical_Architecture.md) |
