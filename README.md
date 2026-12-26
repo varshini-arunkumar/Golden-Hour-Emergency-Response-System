@@ -155,6 +155,7 @@ Sensor parameters include three-axis acceleration, angular velocity, vehicle til
 | **Total** | **₹2,400–₹4,380** |
 
 These are indicative bench prototype costs, excluding installation, recurring connectivity and automotive safety validation.
+The current proof of concept has been developed using freely accessible software and virtual hardware simulation tools, without requiring physical component procurement. The estimated hardware cost of ₹2,400–₹4,380 represents the proposed future bench prototype. The estimate excludes cellular subscription charges, installation, automotive-grade sensor upgrades and safety validation.
 
 ## 6. Results, Limitations and Road Safety Impact
 
