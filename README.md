@@ -10,9 +10,9 @@ An intelligent crash detection and emergency response system featuring ESP32 sim
 
 ### Project Links
 
-- [Software Dashboard Simulation](file:///C:/Users/Administrator/Desktop/Project/separate/Golden%20Hour%20_%20Emergency%20Response%20Demo.html)
+- [Software Dashboard Simulation](Golden Hour_software website.html)
 - [ESP32 Wokwi Simulation](https://wokwi.com/projects/484472228902614017)
-- [Sensor Dataset](dataset/sensor_replay.csv)
+- [Sensor Dataset](sensor_replay.csv)
 - [Demo Video](YOUR_GOOGLE_DRIVE_VIDEO_LINK)
 - [Project Pitch](documentation/Project_Pitch.pptx)
 - [Idea Submission](Golden_Hour_Idea_Submission.pdf)
@@ -202,7 +202,7 @@ The common dataset contains 755 synthetic sensor readings sampled at 50 Hz acros
 
 Sensor parameters include three-axis acceleration, angular velocity, vehicle tilt, speed, GPS coordinates and timestamps.
 
-**Dataset:** [sensor_replay.csv](dataset/sensor_replay.csv)
+**Dataset:** [sensor_replay.csv](sensor_replay.csv)
 
 ### Proposed Physical Hardware
 
@@ -258,14 +258,14 @@ Physical ESP32 implementation, automotive-grade sensors, live GPS, secure cellul
 
 | Resource | Access |
 |---|---|
-| Software simulation | [Launch Dashboard](file:///C:/Users/Administrator/Desktop/Project/separate/Golden%20Hour%20_%20Emergency%20Response%20Demo.html) |
+| Software simulation | [Launch Dashboard](Golden Hour_software website.html) |
 | Hardware simulation | [Open Wokwi Project](https://wokwi.com/projects/484472228902614017) |
-| Sensor dataset | [View CSV](dataset/sensor_replay.csv) |
+| Sensor dataset | [View CSV](sensor_replay.csv) |
 | Demo video | [Watch Demo](YOUR_GOOGLE_DRIVE_VIDEO_LINK) |
 | Project pitch | [View Pitch Deck](documentation/Project_Pitch.pptx) |
 | Idea submission | [View Idea PDF](Golden_Hour_Idea_Submission.pdf) |
-| Technical architecture | [View Architecture](documentation/architecture.md) |
-| Test results | [View Results](documentation/test_results.md) |
+| Technical architecture | [View Architecture](Golden_Hour_Technical_Architecture.md) |
+| Test results | [View Results](Golden_Hour_Test_Report.pdf) |
 
 ## 8. Team and Credits
 
