@@ -10,11 +10,11 @@ An intelligent crash detection and emergency response system featuring ESP32 sim
 
 ### Project Links
 
-- [Software Dashboard Simulation]([Golden Hour_software website.html](https://boisterous-dieffenbachia-df976c.netlify.app))
+- [Software Dashboard Simulation](https://boisterous-dieffenbachia-df976c.netlify.app)
 - [ESP32 Wokwi Simulation](https://wokwi.com/projects/484472228902614017)
 - [Sensor Dataset](sensor_replay.csv)
 - [Demo Video](YOUR_GOOGLE_DRIVE_VIDEO_LINK)
-- [Project Pitch](Golden Hour — Hackathon Pitch)
+- [Project Pitch](Golden Hour — Hackathon Pitch.pptx)
 - [Idea Submission](Golden_Hour_Idea_Submission.pdf)
 
 ## 1. Theme and Problem Definition
