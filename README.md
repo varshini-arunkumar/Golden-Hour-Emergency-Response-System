@@ -176,7 +176,7 @@ Golden-Hour-Emergency-Response-System/
 
 ### Software Prototype
 
-Open `software/Golden_Hour_Replay_Demo.html` in a web browser and select a driving scenario to observe detection, cancellation and simulated emergency coordination.
+Open `[software/Golden_Hour_Replay_Demo.html](https://boisterous-dieffenbachia-df976c.netlify.app)` in a web browser and select a driving scenario to observe detection, cancellation and simulated emergency coordination.
 
 No additional server, login or API key is required.
 
@@ -184,7 +184,7 @@ No additional server, login or API key is required.
 
 Access the Wokwi simulation through the project link provided above. The ESP32 firmware replays embedded sensor readings and demonstrates accident detection using LED indicators, a buzzer, a cancellation button and serial output.
 
-Detailed instructions are available in `documentation/demo_instructions.md`.
+Detailed instructions are available in `[documentation/demo_instructions.md](https://wokwi.com/projects/484472228902614017)`.
 
 ## 5. Dataset and Hardware Components
 
@@ -258,11 +258,11 @@ Physical ESP32 implementation, automotive-grade sensors, live GPS, secure cellul
 
 | Resource | Access |
 |---|---|
-| Software simulation | [Software Dashboard Simulation](Golden Hour_software website.html) |
+| Software simulation | [Software Dashboard Simulation](https://wokwi.com/projects/484472228902614017) |
 | Hardware simulation | [Open Wokwi Project](https://wokwi.com/projects/484472228902614017) |
 | Sensor dataset | [View CSV](sensor_replay.csv) |
 | Demo video | [Watch Demo](YOUR_GOOGLE_DRIVE_VIDEO_LINK) |
-| Project pitch | [View Pitch Deck](Golden Hour — Road Safety Hackathon 2027.pdf) |
+| Project pitch | [View Pitch Deck](Golden_Hour_Hackathon_Pitch.pptx) |
 | Idea submission | [View Idea PDF](Golden_Hour_Idea_Submission.pdf) |
 | Technical architecture | [View Architecture](Golden_Hour_Technical_Architecture.md) |
 | Test results | [View Results](Golden_Hour_Test_Report.pdf) |
@@ -297,9 +297,9 @@ project documentation and presentation.
 
 ### Acknowledgements
 
-**The project concept was developed by the team.
+The project concept was developed by the team.
 AI-assisted tools were used to support software
 development, debugging and technical documentation.
-**---
+
 
 **Golden Hour — Every Second Matters.**
