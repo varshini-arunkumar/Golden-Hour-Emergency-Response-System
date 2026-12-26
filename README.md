@@ -1,45 +1,54 @@
 # Golden-Hour-Emergency-Response-System
 An intelligent crash detection and emergency response system featuring ESP32 simulation, CSV-based sensor replay, automatic accident detection, GPS-based SOS alerts, false-alarm cancellation, ambulance and hospital selection, offline alert recovery, and green corridor visualization. Developed for Road Safety Hackathon 2027.
 # Golden Hour
-## Intelligent Crash Detection & Emergency Response System
+### Intelligent Crash Detection & Emergency Response System
 
 **Road Safety Hackathon 2027**  
 **Theme 3: Emergency Care that Saves Crash Victims**
 
-## 1. Problem Definition
+**Project Status:** Simulated Proof of Concept
 
-Victims of serious road accidents may be unable to communicate their location or independently request emergency assistance. Delays in accident identification, location reporting and emergency response coordination can affect access to time-sensitive medical care during the Golden Hour.
+### Project Links
 
-Golden Hour aims to address these challenges through an automated crash detection and emergency response coordination system.
+- [Software Dashboard Simulation](YOUR_WEBSITE_LINK)
+- [ESP32 Wokwi Simulation](YOUR_WOKWI_LINK)
+- [Sensor Dataset](dataset/sensor_replay.csv)
+- [Demo Video](YOUR_GOOGLE_DRIVE_VIDEO_LINK)
+- [Project Pitch](documentation/Project_Pitch.pptx)
+- [Idea Submission](documentation/Idea_Submission.pdf)
+
+## 1. Theme and Problem Definition
+
+Victims of serious road accidents may be unable to communicate their location or independently request emergency assistance. Delays in accident identification, location reporting and emergency coordination can affect access to time-sensitive medical care.
+
+Golden Hour aims to reduce the delay between accident occurrence and emergency responder awareness, particularly for road users in isolated and low-connectivity areas.
 
 ## 2. Solution Overview
 
-Golden Hour integrates embedded systems, sensor-based accident detection and an interactive software dashboard to demonstrate intelligent emergency response coordination.
+Golden Hour is an intelligent crash detection and emergency response proof of concept combining embedded systems, sensor data analysis and an interactive software dashboard.
 
-The system consists of two independent simulations:
+The project consists of two independent simulations that use a common synthetic sensor dataset:
 
-- A software-based emergency response dashboard.
-- An ESP32-based virtual hardware prototype using Wokwi.
+- Software-based emergency response dashboard.
+- ESP32-based virtual hardware prototype developed using Wokwi.
 
-Both simulations replay a common synthetic sensor dataset and implement consistent crash detection logic.
+### Key Features
 
-## 3. Key Features
+- Automatic collision and rollover detection.
+- Multi-parameter sensor analysis.
+- 10-second false-alarm cancellation.
+- GPS-based accident location reporting.
+- Simulated automatic SOS notifications.
+- Ambulance and trauma-capable hospital selection.
+- Offline alert queuing and retry.
+- Green corridor visualization.
+- Downloadable incident reports.
 
-- Automatic accident and rollover detection
-- Multi-parameter sensor analysis
-- Common CSV-based sensor data replay
-- Real-time sensor visualization
-- 10-second false-alarm cancellation window
-- GPS-based accident location reporting
-- Simulated automatic SOS notifications
-- Available ambulance selection
-- Trauma-capable hospital selection
-- Offline emergency alert queuing
-- Automatic retry after network restoration
-- Green corridor visualization
-- Downloadable incident reports
+### Novelty
 
-## 4. System Architecture
+Golden Hour proposes an affordable retrofit-oriented approach that combines crash detection, false-alarm cancellation, offline alert recovery and resource-aware emergency coordination within a unified workflow.
+
+## 3. System Architecture and Methodology
 
 ```text
        Common CSV Sensor Dataset
@@ -52,10 +61,8 @@ Both simulations replay a common synthetic sensor dataset and implement consiste
            /              \
          No               Yes
          |                 |
-      Continue         Warning and
-      Monitoring       Cancellation
-                           |
-                   10-second Countdown
+      Continue        10-second
+      Monitoring      Cancellation
                            |
                     Simulated SOS
                            |
@@ -68,19 +75,21 @@ Both simulations replay a common synthetic sensor dataset and implement consiste
                    Visualization
 ```
 
-### Crash Detection Methodology
-
-The system analyses acceleration magnitude, vehicle tilt and speed reduction to identify suspected accidents.
+### Detection Logic
 
 | Parameter | Collision | Rollover |
 |---|---:|---:|
-| Acceleration | ≥ 5g | ≥ 3g |
+| Acceleration magnitude | ≥ 5g | ≥ 3g |
 | Speed reduction | ≥ 25 km/h | ≥ 15 km/h |
 | Absolute tilt | Not required | ≥ 65° |
 
-These thresholds are illustrative and require real-world calibration before deployment.
+The thresholds are illustrative and require representative real-world calibration.
 
-## 5. Repository Structure
+### Technology Stack
+
+ESP32 · Arduino C++ · Wokwi · HTML · CSS · JavaScript · Python · Node.js · CSV · Embedded Systems · IoT
+
+## 4. Repository Structure and Execution
 
 ```text
 Golden-Hour-Emergency-Response-System/
@@ -88,124 +97,40 @@ Golden-Hour-Emergency-Response-System/
 ├── README.md
 ├── software/
 │   └── Golden_Hour_Replay_Demo.html
-│
 ├── dataset/
 │   └── sensor_replay.csv
-│
 ├── hardware/
 │   ├── sketch.ino
 │   └── diagram.json
-│
 ├── documentation/
 │   ├── architecture.md
 │   ├── demo_instructions.md
 │   ├── test_results.md
 │   ├── Idea_Submission.pdf
 │   └── Project_Pitch.pptx
-│
 ├── tests/
-│   └── Automated test scripts and results
-│
 └── screenshots/
 ```
 
-## 6. Dataset
+### Software Prototype
 
-The project uses a common synthetic dataset containing 755 sensor readings sampled at 50 Hz across five scenarios.
+Open `software/Golden_Hour_Replay_Demo.html` in a web browser and select a driving scenario to observe detection, cancellation and simulated emergency coordination.
+
+No additional server, login or API key is required.
+
+### Hardware Prototype
+
+Access the Wokwi simulation through the project link provided above. The ESP32 firmware replays embedded sensor readings and demonstrates accident detection using LED indicators, a buzzer, a cancellation button and serial output.
+
+Detailed instructions are available in `documentation/demo_instructions.md`.
+
+## 5. Dataset and Hardware Components
+
+### Dataset
+
+The common dataset contains 755 synthetic sensor readings sampled at 50 Hz across five driving scenarios.
 
 | Scenario | Expected Outcome |
-|---|---|
-| Normal driving | No emergency alert |
-| Pothole | No emergency alert |
-| Hard braking | No emergency alert |
-| Major collision | Crash detected |
-| Vehicle rollover | Crash detected |
-
-### Sensor Parameters
-
-- Three-axis acceleration
-- Three-axis angular velocity
-- Vehicle tilt angle
-- Vehicle speed
-- GPS latitude and longitude
-- Timestamp
-- Scenario classification
-
-The dataset is synthetically generated to demonstrate representative driving and accident conditions. It does not contain actual recorded crash measurements.
-
-## 7. Setup and Execution
-
-### Software Simulation
-
-1. Download or clone the repository.
-2. Open `software/Golden_Hour_Replay_Demo.html` in Chrome, Edge or Firefox.
-3. Select a driving scenario.
-4. Observe the sensor readings and detection status.
-5. Select Collision or Rollover to initiate the emergency countdown.
-6. Cancel the alert or allow the countdown to expire.
-7. Observe the simulated ambulance and hospital selection.
-8. Enable network outage simulation to test alert queuing and recovery.
-9. Download the generated incident report.
-
-No additional server, API key or software installation is required.
-
-### Hardware Simulation Using Wokwi
-
-1. Visit https://wokwi.com/.
-2. Create a new ESP32 project.
-3. Copy the contents of `hardware/sketch.ino` into the Arduino sketch editor.
-4. Replace the diagram configuration with `hardware/diagram.json`.
-5. Start the simulation.
-6. Use the serial monitor to select a driving scenario.
-7. Observe the LED indicators, buzzer, crash detection status and emergency alert output.
-
-The ESP32 firmware uses sensor readings embedded from the common CSV dataset. The software dashboard and Wokwi simulations operate independently.
-
-## 8. Technologies Used
-
-- ESP32
-- Arduino C++
-- Wokwi
-- HTML5
-- CSS3
-- JavaScript
-- Python
-- Node.js
-- CSV-based sensor replay
-- Rule-based crash detection
-- Finite state machine
-- Haversine distance algorithm
-- Embedded systems and IoT
-
-## 9. Proposed Hardware Implementation
-
-| Component | Estimated Cost |
-|---|---:|
-| ESP32 microcontroller | ₹350–₹500 |
-| IMU sensor | ₹100–₹180 |
-| GNSS/GPS module | ₹350–₹600 |
-| LTE communication module | ₹1,200–₹2,500 |
-| Buzzer, LEDs and push button | ₹100 |
-| Protected power supply and enclosure | ₹300–₹500 |
-| **Total Estimated Cost** | **₹2,400–₹4,380** |
-
-These are indicative bench prototype costs, excluding installation, cellular connectivity, automotive-grade component upgrades and safety validation.
-
-## 10. Test Results
-
-| Test Category | Result |
-|---|---|
-| Core automated software tests | 19/19 passed |
-| Mock interface tests | 6/6 passed |
-| Desktop firmware mock testing | Passed |
-| JavaScript and portable C++ consistency | Matched across 755 readings |
-| Actual browser verification | Pending |
-| Online Wokwi verification | Pending |
-| Physical hardware testing | Future implementation |
-
-### Scenario Results
-
-| Scenario | Detection Result |
 |---|---|
 | Normal driving | No SOS |
 | Pothole | No SOS |
@@ -213,139 +138,99 @@ These are indicative bench prototype costs, excluding installation, cellular con
 | Collision | Crash detected |
 | Rollover | Crash detected |
 
-Additional automated checks cover false-alarm cancellation, offline alert recovery, duplicate prevention, resource selection and incident generation.
+Sensor parameters include three-axis acceleration, angular velocity, vehicle tilt, speed, GPS coordinates and timestamps.
 
-The results demonstrate deterministic functionality under synthetic test conditions and do not establish real-world accident detection accuracy.
+**Dataset:** [sensor_replay.csv](dataset/sensor_replay.csv)
 
-## 11. Novelty
+### Proposed Physical Hardware
 
-Automatic crash notification systems already exist, including eCall. Golden Hour proposes a combined retrofit-oriented approach incorporating:
+| Component | Estimated Cost |
+|---|---:|
+| ESP32 | ₹350–₹500 |
+| IMU sensor | ₹100–₹180 |
+| GNSS/GPS module | ₹350–₹600 |
+| LTE communication module | ₹1,200–₹2,500 |
+| Buzzer, LEDs and push button | ₹100 |
+| Protected power supply and enclosure | ₹300–₹500 |
+| **Total** | **₹2,400–₹4,380** |
 
-- Multiple sensor parameters for crash detection.
-- False-alarm cancellation.
-- Offline emergency alert recovery.
-- Resource-aware ambulance and hospital selection.
-- A unified emergency response workflow.
-- Common sensor replay for software and embedded system validation.
+These are indicative bench prototype costs, excluding installation, recurring connectivity and automotive safety validation.
 
-The proposed design focuses on affordability, adaptability and potential deployment across mixed vehicle fleets.
+## 6. Results, Limitations and Road Safety Impact
 
-## 12. Road Safety Impact
+### Software Validation
 
-Golden Hour aims to:
+| Test Category | Result |
+|---|---|
+| Core automated software tests | 19/19 passed |
+| Mock interface tests | 6/6 passed |
+| Desktop firmware mock testing | Passed |
+| JavaScript and portable C++ consistency | Matched across 755 readings |
+| Browser verification | Pending |
+| Online Wokwi verification | Pending |
+| Physical hardware validation | Future implementation |
 
-- Reduce delays in reporting serious accidents.
-- Improve accident location communication.
-- Minimize unnecessary emergency alerts.
-- Support ambulance and hospital coordination.
-- Improve access to time-sensitive emergency care.
+The automated tests cover crash detection, cancellation, offline alert recovery, duplicate prevention, location payloads and emergency resource selection.
 
-### Proposed Impact Measurement
+### Road Safety Impact
 
-Future controlled trials will evaluate:
+Golden Hour aims to reduce delays in accident reporting, improve location communication and support efficient emergency response coordination.
 
-- Crash detection reliability.
-- Missed accident detection rate.
-- False alerts per driving hour.
-- Crash-to-notification delay.
-- Emergency message delivery success.
-- GPS location accuracy.
-- Emergency resource selection suitability.
+Future controlled trials will evaluate notification delay, false-alert frequency, missed accident detection, GPS accuracy and delivery success.
 
-No actual reduction in fatalities or emergency response time has been measured at the current stage.
+### Limitations
 
-## 13. Feasibility and Scalability
+- The dataset and GPS coordinates are synthetic.
+- Emergency notifications and resource selection are simulated.
+- Green corridor visualization does not control actual traffic signals.
+- Software and hardware simulations operate independently.
+- The offline alert queue is not persistent.
+- Real-world detection accuracy and emergency response time improvements have not been established.
 
-The system is designed as a potential retrofit solution for:
+### Future Scope
 
-- Two-wheelers
-- Passenger vehicles
-- Commercial vehicle fleets
-- Public transportation
-- Rural and highway transportation networks
+Physical ESP32 implementation, automotive-grade sensors, live GPS, secure cellular communication, persistent alert storage, authorised emergency service integration and controlled pilot deployment.
 
-Future adoption would require collaboration with ambulance providers, hospitals, fleet operators and road safety authorities.
+## 7. Demonstration and Documentation
 
-The modular architecture allows the proposed system to be adapted to different vehicle types and geographical regions following appropriate validation.
+| Resource | Access |
+|---|---|
+| Software simulation | [Launch Dashboard](YOUR_WEBSITE_LINK) |
+| Hardware simulation | [Open Wokwi Project](YOUR_WOKWI_LINK) |
+| Sensor dataset | [View CSV](dataset/sensor_replay.csv) |
+| Demo video | [Watch Demo](YOUR_GOOGLE_DRIVE_VIDEO_LINK) |
+| Project pitch | [View Pitch Deck](documentation/Project_Pitch.pptx) |
+| Idea submission | [View Idea PDF](documentation/Idea_Submission.pdf) |
+| Technical architecture | [View Architecture](documentation/architecture.md) |
+| Test results | [View Results](documentation/test_results.md) |
 
-## 14. Future Enhancements
+## 8. Team and Credits
 
-- Physical ESP32 hardware implementation.
-- Automotive-grade crash detection sensors.
-- Real-time GPS tracking.
-- Secure cellular communication.
-- Persistent offline alert storage.
-- Authenticated emergency service integration.
-- Real-time ambulance availability.
-- Hospital capacity and trauma facility updates.
-- Authorised intelligent traffic signal coordination.
-- Real-world data collection and algorithm calibration.
-- Controlled pilot deployment.
+### Team Members
 
-## 15. Limitations
+| Name | Institution | Department |
+|---|---|---|
+| Varshini Arunkumar | VIT Chennai | ECE |
+| Deepika Ravishankar | VIT Chennai | ECE |
 
-Golden Hour is currently a simulated proof of concept.
+**Batch:** 2026 Intake
 
-- Sensor readings and GPS coordinates are synthetic.
-- Emergency calls, messages and dispatches are simulated.
-- Hospital and ambulance information is fictional.
-- Green corridor visualization does not control real traffic signals.
-- The offline queue is temporary and resets when the application is restarted.
-- Detection thresholds require representative real-world testing.
-- Software and hardware simulations operate independently without live communication.
-- Physical hardware has not yet been constructed or validated.
+### Proposed Individual Responsibilities
 
-The prototype must not be used as an actual emergency response system.
+**Varshini Arunkumar:** Embedded systems, ESP32 simulation, sensor analysis, detection logic and technical validation.
 
-## 16. Demo and Project Documentation
-
-- Demo Video: [Insert Google Drive link]
-- Wokwi Simulation: [Insert Wokwi project link]
-- Idea Submission: Available in the documentation folder.
-- Project Pitch: Available in the documentation folder.
-- Technical Architecture: Available in the documentation folder.
-- Test Results: Available in the documentation folder.
-
-## 17. Team
-
-### Varshini Arunkumar
-
-B.Tech — Electronics and Communication Engineering  
-VIT Chennai | 2026 Intake
-
-Proposed responsibilities:
-
-- Embedded systems and ESP32 simulation
-- Sensor data analysis
-- Crash detection methodology
-- Technical architecture and validation
-
-### Deepika Ravishankar
-
-B.Tech — Electronics and Communication Engineering  
-VIT Chennai | 2026 Intake
-
-Proposed responsibilities:
-
-- Software dashboard verification
-- Emergency response workflow
-- Research and documentation
-- Test observations and project presentation
+**Deepika Ravishankar:** Software dashboard verification, emergency response workflow, research, documentation and presentation.
 
 Individual contributions are to be confirmed before final submission.
 
-## 18. References
+### References
 
-- World Health Organization — Road Traffic Injuries
-- Centre of Excellence for Road Safety — Road Safety Hackathon 2027
-- European Commission — Interoperable EU-wide eCall System
-- Wokwi — ESP32 and MPU6050 Documentation
-
-## 19. Credits
+- [World Health Organization — Road Traffic Injuries](https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries)
+- [Road Safety Hackathon 2027](https://coers.iitm.ac.in/road-safety-hackathon-2027/)
+- [European Commission — eCall](https://transport.ec.europa.eu/transport-themes/smart-mobility/road/its-directive-and-action-plan/interoperable-eu-wide-ecall_en)
+- [Wokwi Documentation](https://docs.wokwi.com/)
 
 Original project concept proposed by the team. Prototype implementation and documentation prepared with ChatGPT assistance.
-
-Developed for **Road Safety Hackathon 2027 — Theme 3: Emergency Care that Saves Crash Victims.**
 
 ---
 
