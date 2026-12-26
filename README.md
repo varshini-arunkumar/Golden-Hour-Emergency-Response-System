@@ -14,7 +14,7 @@ An intelligent crash detection and emergency response system featuring ESP32 sim
 - [ESP32 Wokwi Simulation](https://wokwi.com/projects/484472228902614017)
 - [Sensor Dataset](sensor_replay.csv)
 - [Demo Video](YOUR_GOOGLE_DRIVE_VIDEO_LINK)
-- [Project Pitch](Golden Hour — Hackathon Pitch.pptx)
+- [Project Pitch](Golden_Hour_Hackathon_Pitch.pptx)
 - [Idea Submission](Golden_Hour_Idea_Submission.pdf)
 
 ## 1. Theme and Problem Definition
