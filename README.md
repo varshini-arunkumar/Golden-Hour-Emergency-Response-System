@@ -176,7 +176,7 @@ Golden-Hour-Emergency-Response-System/
 
 ### Software Prototype
 
-Open `[software/Golden_Hour_Replay_Demo.html](https://boisterous-dieffenbachia-df976c.netlify.app)` in a web browser and select a driving scenario to observe detection, cancellation and simulated emergency coordination.
+Open [software/Golden_Hour_Replay_Demo.html](https://boisterous-dieffenbachia-df976c.netlify.app) in a web browser and select a driving scenario to observe detection, cancellation and simulated emergency coordination.
 
 No additional server, login or API key is required.
 
@@ -184,7 +184,7 @@ No additional server, login or API key is required.
 
 Access the Wokwi simulation through the project link provided above. The ESP32 firmware replays embedded sensor readings and demonstrates accident detection using LED indicators, a buzzer, a cancellation button and serial output.
 
-Detailed instructions are available in `[documentation/demo_instructions.md](https://wokwi.com/projects/484472228902614017)`.
+Detailed instructions are available in [documentation/demo_instructions.md](https://wokwi.com/projects/484472228902614017).
 
 ## 5. Dataset and Hardware Components
 
