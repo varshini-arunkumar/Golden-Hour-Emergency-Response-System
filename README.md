@@ -15,7 +15,7 @@ An intelligent crash detection and emergency response system featuring ESP32 sim
 - [Sensor Dataset](dataset/sensor_replay.csv)
 - [Demo Video](YOUR_GOOGLE_DRIVE_VIDEO_LINK)
 - [Project Pitch](documentation/Project_Pitch.pptx)
-- [Idea Submission](documentation/Idea_Submission.pdf)
+- [Idea Submission](Golden_Hour_Idea_Submission.pdf)
 
 ## 1. Theme and Problem Definition
 
@@ -263,7 +263,7 @@ Physical ESP32 implementation, automotive-grade sensors, live GPS, secure cellul
 | Sensor dataset | [View CSV](dataset/sensor_replay.csv) |
 | Demo video | [Watch Demo](YOUR_GOOGLE_DRIVE_VIDEO_LINK) |
 | Project pitch | [View Pitch Deck](documentation/Project_Pitch.pptx) |
-| Idea submission | [View Idea PDF](documentation/Idea_Submission.pdf) |
+| Idea submission | [View Idea PDF](Golden_Hour_Idea_Submission.pdf) |
 | Technical architecture | [View Architecture](documentation/architecture.md) |
 | Test results | [View Results](documentation/test_results.md) |
 
