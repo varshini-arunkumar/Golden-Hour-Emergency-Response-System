@@ -14,7 +14,7 @@ An intelligent crash detection and emergency response system featuring ESP32 sim
 - [ESP32 Wokwi Simulation](https://wokwi.com/projects/484472228902614017)
 - [Sensor Dataset](sensor_replay.csv)
 - [Demo Video](YOUR_GOOGLE_DRIVE_VIDEO_LINK)
-- [Project Pitch](documentation/Project_Pitch.pptx)
+- [Project Pitch](Golden Hour — Road Safety Hackathon 2027.pdf)
 - [Idea Submission](Golden_Hour_Idea_Submission.pdf)
 
 ## 1. Theme and Problem Definition
@@ -262,7 +262,7 @@ Physical ESP32 implementation, automotive-grade sensors, live GPS, secure cellul
 | Hardware simulation | [Open Wokwi Project](https://wokwi.com/projects/484472228902614017) |
 | Sensor dataset | [View CSV](sensor_replay.csv) |
 | Demo video | [Watch Demo](YOUR_GOOGLE_DRIVE_VIDEO_LINK) |
-| Project pitch | [View Pitch Deck](documentation/Project_Pitch.pptx) |
+| Project pitch | [View Pitch Deck](Golden Hour — Road Safety Hackathon 2027.pdf) |
 | Idea submission | [View Idea PDF](Golden_Hour_Idea_Submission.pdf) |
 | Technical architecture | [View Architecture](Golden_Hour_Technical_Architecture.md) |
 | Test results | [View Results](Golden_Hour_Test_Report.pdf) |
