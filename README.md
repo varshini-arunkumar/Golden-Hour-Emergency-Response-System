@@ -258,7 +258,7 @@ Physical ESP32 implementation, automotive-grade sensors, live GPS, secure cellul
 
 | Resource | Access |
 |---|---|
-| Software simulation | [Launch Dashboard](Golden Hour_software website.html) |
+| Software simulation | [Software Dashboard Simulation](Golden Hour_software website.html) |
 | Hardware simulation | [Open Wokwi Project](https://wokwi.com/projects/484472228902614017) |
 | Sensor dataset | [View CSV](sensor_replay.csv) |
 | Demo video | [Watch Demo](YOUR_GOOGLE_DRIVE_VIDEO_LINK) |
