@@ -297,9 +297,9 @@ project documentation and presentation.
 
 ### Acknowledgements
 
-The project concept was developed by the team.
+**The project concept was developed by the team.
 AI-assisted tools were used to support software
 development, debugging and technical documentation.
----
+**---
 
 **Golden Hour — Every Second Matters.**
