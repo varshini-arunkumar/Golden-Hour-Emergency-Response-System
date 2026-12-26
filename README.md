@@ -77,13 +77,75 @@ Golden Hour proposes an affordable retrofit-oriented approach that combines cras
 
 ### Detection Logic
 
+The system uses a multi-parameter detection algorithm
+combining resultant acceleration, vehicle tilt and
+speed reduction to identify suspected accidents.
+
+#### Programmed Thresholds
+
 | Parameter | Collision | Rollover |
 |---|---:|---:|
 | Acceleration magnitude | ≥ 5g | ≥ 3g |
 | Speed reduction | ≥ 25 km/h | ≥ 15 km/h |
 | Absolute tilt | Not required | ≥ 65° |
 
-The thresholds are illustrative and require representative real-world calibration.
+All required conditions within a detection rule must
+be satisfied simultaneously to trigger an alert.
+
+#### Sensor Dataset Analysis
+
+The following values were calculated from the 755
+synthetic sensor readings used in both simulations.
+
+| Scenario | Peak Acceleration (g) | Maximum Tilt (°) | Maximum Speed Reduction (km/h) | Detection |
+|---|---:|---:|---:|---|
+| Normal driving | 1.035 | 3.50 | 0 | No SOS |
+| Pothole | 3.738 | 7.00 | 1.073 | No SOS |
+| Hard braking | 1.320 | 5.00 | 52.688 | No SOS |
+| Collision | 7.696 | 35.00 | 60.000 | Crash detected |
+| Rollover | 4.259 | 82.00 | 38.000 | Crash detected |
+
+Maximum values are calculated across each complete
+scenario and may occur at different timestamps.
+
+#### Readings at the Moment of Detection
+
+| Parameter | Collision | Rollover |
+|---|---:|---:|
+| Detection timestamp | 1.140 s | 1.160 s |
+| Resultant acceleration | 7.696g | 4.148g |
+| Tilt angle | 25° | 82° |
+| Previous peak speed | 60 km/h | 38 km/h |
+| Current speed | 34.808 km/h | 22.184 km/h |
+| Speed reduction | 25.192 km/h | 15.816 km/h |
+| Detection status | Collision detected | Rollover detected |
+
+#### Mathematical Model
+
+Resultant acceleration:
+
+a = √(ax² + ay² + az²)
+
+Speed reduction:
+
+Δv = Maximum recorded speed up to the current sample
+     − Current speed
+
+#### Observations
+
+- Normal driving does not satisfy either detection rule.
+- Potholes produce acceleration spikes without sufficient speed loss.
+- Hard braking produces significant speed reduction without sufficient impact acceleration.
+- Collision satisfies both impact and speed-loss thresholds.
+- Rollover satisfies impact, tilt and speed-loss thresholds.
+
+The results demonstrate multi-parameter accident
+detection under the supplied synthetic test scenarios.
+
+The thresholds are illustrative and require
+representative real-world calibration. Detection
+timestamps represent elapsed synthetic replay time,
+not verified real-world detection latency.
 
 ### Technology Stack
 
@@ -216,13 +278,15 @@ Physical ESP32 implementation, automotive-grade sensors, live GPS, secure cellul
 
 **Batch:** 2026 Intake
 
-### Proposed Individual Responsibilities
+### Individual Contributions
 
-**Varshini Arunkumar:** Embedded systems, ESP32 simulation, sensor analysis, detection logic and technical validation.
+**Varshini Arunkumar:** Embedded systems, ESP32 simulation,
+sensor data analysis, crash detection logic, system architecture
+and technical validation.
 
-**Deepika Ravishankar:** Software dashboard verification, emergency response workflow, research, documentation and presentation.
-
-Individual contributions are to be confirmed before final submission.
+**Deepika Ravishankar:** Software dashboard verification,
+emergency response workflow, road safety research,
+project documentation and presentation.
 
 ### References
 
@@ -231,8 +295,11 @@ Individual contributions are to be confirmed before final submission.
 - [European Commission — eCall](https://transport.ec.europa.eu/transport-themes/smart-mobility/road/its-directive-and-action-plan/interoperable-eu-wide-ecall_en)
 - [Wokwi Documentation](https://docs.wokwi.com/)
 
-Original project concept proposed by the team. Prototype implementation and documentation prepared with ChatGPT assistance.
+### Acknowledgements
 
+The project concept was developed by the team.
+AI-assisted tools were used to support software
+development, debugging and technical documentation.
 ---
 
 **Golden Hour — Every Second Matters.**
